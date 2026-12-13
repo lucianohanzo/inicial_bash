@@ -21,6 +21,9 @@ apt install -y qemu-guest-agent
 # Sub terminal
 apt install -y tmux
 
+# FFMPEG
+apt install -y ffmpeg
+
 # Instalação dos visualizador do sistema.
 apt install -y fastfetch
 
@@ -32,4 +35,3 @@ apt install -y resolvconf
 
 # Visualiza o sistema.
 fastfetch
-
